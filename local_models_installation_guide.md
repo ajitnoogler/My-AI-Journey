@@ -121,11 +121,35 @@ Run these verification commands to confirm that all 13 Hugging Face models and a
 
 ```bash
 # 1. Inspect Hugging Face Hub cache (~/.cache/huggingface/hub)
-hf cache scan
+hf cache list
 # Note: Use `huggingface-cli scan-cache` if using an older huggingface_hub version
 
 # 2. List all installed Ollama models
 ollama list
+```
+
+
+### Expected `hf cache list` Output
+
+```text
+
+ID                                                      SIZE LAST_ACCESSED  LAST_MODIFIED  REFS
+----------------------------------------------------- ------ -------------- -------------- ----------------
+model/cross-encoder/ms-marco-MiniLM-L-6-v2             91.8M 2 hours ago    9 hours ago    main
+model/distilbert-base-cased-distilled-squad           261.4M 1 hour ago     1 hour ago     main
+model/distilbert-base-uncased-finetuned-sst-2-english 268.1M 2 hours ago    8 hours ago    main
+model/distilgpt2                                      355.7M 2 hours ago    2 weeks ago    main
+model/google/flan-t5-small                            311.1M 2 hours ago    9 hours ago    main
+model/gpt2                                              2.9M 2 weeks ago    2 weeks ago    main
+model/laion/clap-htsat-unfused                          1.2G 39 minutes ago 39 minutes ago main, refs/pr/3
+model/microsoft/trocr-base-printed                      1.3G 24 minutes ago 24 minutes ago main
+model/openai/clip-vit-base-patch32                      1.2G 1 hour ago     1 hour ago     main, refs/pr/66
+model/openai/whisper-small                            971.4M 52 minutes ago 52 minutes ago main
+model/openai/whisper-tiny                             155.4M 1 hour ago     1 hour ago     main
+model/sentence-transformers/all-MiniLM-L6-v2          387.1M 2 hours ago    2 weeks ago    main
+model/sshleifer/distilbart-cnn-12-6                     2.4G 1 hour ago     1 hour ago     main, refs/pr/29
+
+Found 13 repo(s) for a total of 16 revision(s) and 9.0G on disk.
 ```
 
 ### Expected `ollama list` Output
