@@ -1,4 +1,4 @@
-# Step-by-Step Guide: Installing All 17 Local AI Models (Hugging Face & Ollama) on macOS
+# Step-by-Step Guide: Installing All 17 Local AI Models (Hugging Face & Ollama) on macOS that works
 
 This guide provides reproducible instructions to set up a clean Python environment, cache all **13 Hugging Face task-specific models** (filtering out duplicate framework weights to save ~18 GB of disk space), and pull all **4 Ollama quantized models** on Apple Silicon (MacBook Pro M3).
 
